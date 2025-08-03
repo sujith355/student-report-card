@@ -8,8 +8,6 @@ This is a simple Python mini-project for managing student profiles and marks usi
 - Ensure unique roll numbers
 - View all student data
 - Calculate total, average, and grade
-- Delete student by roll number
-- Update student marks
 - Search student by name or roll number
 
 ## 📌 Technologies Used
